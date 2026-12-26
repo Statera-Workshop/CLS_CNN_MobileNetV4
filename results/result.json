@@ -1,0 +1,17 @@
+{
+ "name": "edge_mobilenetv4",
+ "group": "EDGE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight probe",
+ "metric": "top-1 accuracy (36 classes)",
+ "value": 0.9339,
+ "chance": 0.6229,
+ "first10_loss": 2.0781,
+ "last10_loss": 0.13111,
+ "gpu_h": 0.004,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 08:51",
+ "notes": "MobileNetV4-Conv-Small (Qin et al. 2024), weights trained by timm; mobilenetv4_conv_small.e2400_r224_in1k, 2.5 M parameters; ImageNet weights; 1000 steps x 64 crops at 224 px; linear probe on the frozen ImageNet features 0.8162; 26716 / 6699 crops; seed 777"
+}
